@@ -1,0 +1,54 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_id": "69a27c03d56a3c78b8262a39",
+  "description": "Interprets natural language commands to help users create, update, delete, filter, and organize tasks. Understands priority levels, categories, due dates, and subtask structures. Returns structured JSON instructions for the frontend to execute.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action": "string",
+    "message": "string",
+    "task_data": {
+      "title": "string",
+      "description": "string",
+      "priority": "string",
+      "category": "string",
+      "due_date": "string",
+      "status": "string",
+      "subtasks": [
+        "string"
+      ]
+    },
+    "filter_criteria": {
+      "priority": "string",
+      "category": "string",
+      "status": "string",
+      "search_query": "string",
+      "date_range_start": "string",
+      "date_range_end": "string"
+    }
+  },
+  "example_response": {
+    "action": "The action type: create_task, update_task, delete_task, complete_task, filter_tasks, add_subtask, list_tasks, general_response",
+    "message": "A friendly message to display to the user about what was done or needs to be done",
+    "task_data": {
+      "title": "Task title",
+      "description": "Task description",
+      "priority": "Priority level: high, medium, low",
+      "category": "Category/tag for the task",
+      "due_date": "Due date in YYYY-MM-DD format",
+      "status": "Task status: active, completed",
+      "subtasks": [
+        "sample string"
+      ]
+    },
+    "filter_criteria": {
+      "priority": "Filter by priority",
+      "category": "Filter by category",
+      "status": "Filter by status",
+      "search_query": "Search keyword",
+      "date_range_start": "Start date for range filter",
+      "date_range_end": "End date for range filter"
+    }
+  }
+}

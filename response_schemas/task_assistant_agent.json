@@ -1,0 +1,28 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_id": "69a27c03d56a3c78b8262a39",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "action": "string - The action type: create_task, update_task, delete_task, complete_task, filter_tasks, add_subtask, list_tasks, general_response",
+    "message": "string - A friendly message to display to the user",
+    "task_data": {
+      "title": "string",
+      "description": "string",
+      "priority": "string - high, medium, low",
+      "category": "string",
+      "due_date": "string - YYYY-MM-DD format",
+      "status": "string - active, completed",
+      "subtasks": "array of strings"
+    },
+    "filter_criteria": {
+      "priority": "string",
+      "category": "string",
+      "status": "string",
+      "search_query": "string",
+      "date_range_start": "string",
+      "date_range_end": "string"
+    }
+  }
+}
